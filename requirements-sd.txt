@@ -1,0 +1,14 @@
+# =====================================================================
+# SD upscale (Stable Diffusion + ControlNet Tile) extra dependencies
+# Prereq: PyTorch CUDA (torch / torchvision) already installed
+# Install: pip install -r requirements-sd.txt
+# =====================================================================
+
+# ---- Stable Diffusion runtime ----
+diffusers>=0.27.0
+transformers>=4.30.0
+accelerate>=0.25.0
+safetensors>=0.4.0
+
+# ---- Image loading ----
+Pillow>=9.1.0

@@ -1,0 +1,25 @@
+# =====================================================================
+# Real-ESRGAN 云端（纯 CPU）依赖清单
+# 安装：pip install -r requirements.txt
+# =====================================================================
+
+# ---- 网页界面 ----
+gradio>=4.0.0
+
+# ---- 深度学习框架（云端 CPU 版）----
+# Linux 云端从 PyPI 直接 pip install torch 即为 CPU 版。
+# 若想安装更小的 CPU 专用包，可改用：
+#     pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0.0
+torchvision>=0.15.0
+
+# ---- 核心算法 ----
+realesrgan==0.3.0
+basicsr>=1.4.2,<2
+
+# ---- 图像处理 ----
+# 云端无显示器，用 headless 版 opencv，避免 libGL 报错。
+# 若 basicsr 自动拉取了 opencv-python 并出现 libGL 冲突，可执行：
+#     apt-get update && apt-get install -y libgl1 libglib2.0-0
+opencv-python-headless>=4.5.0
+numpy>=1.22,<2
